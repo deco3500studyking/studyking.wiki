@@ -17,19 +17,19 @@ Gaming Addiction Survey
    - [ ] Never
 
 # Views on Anti-Addiction Programs:
-14. Are you aware of anti-addiction programs? [ ] Yes [ ] No
-15. Do you think anti-addiction programs are effective?
+5. Are you aware of anti-addiction programs? [ ] Yes [ ] No
+6. Do you think anti-addiction programs are effective?
    - [ ] Very effective
    - [ ] Somewhat effective
    - [ ] Not effective
    - [ ] Unsure
-16. What features or characteristics do you hope to see in anti-addiction programs? (Multiple choices allowed)
+7. What features or characteristics do you hope to see in anti-addiction programs? (Multiple choices allowed)
    - [ ] Gaming time limit
    - [ ] Regular reminders to take breaks
    - [ ] Parental monitoring features
    - [ ] Game content filtering
    - [ ] Others: ______
-17. Do you have any suggestions or opinions about anti-addiction programs? ______________________________
+8. Do you have any suggestions or opinions about anti-addiction programs? ______________________________
 
 Experience with Gaming Addiction:
 9. Do you feel you have a tendency to get addicted to games?
@@ -43,48 +43,48 @@ Experience with Gaming Addiction:
    - [ ] No
 
 # Social and Interpersonal Relationships:
-5. Has gaming reduced the time you spend with family and friends?
+12. Has gaming reduced the time you spend with family and friends?
    - [ ] Often
    - [ ] Sometimes
    - [ ] Rarely
    - [ ] Never
-6. Have you had conflicts with friends in real life due to disputes or competitions in games?
+13. Have you had conflicts with friends in real life due to disputes or competitions in games?
    - [ ] Yes
    - [ ] No
 
 # Physical Health:
-7. Have you experienced physical discomfort (e.g., neck pain, vision problems) due to prolonged gaming?
+14. Have you experienced physical discomfort (e.g., neck pain, vision problems) due to prolonged gaming?
    - [ ] Yes
    - [ ] No
-8. Do you neglect meals or sleep because of gaming?
+15. Do you neglect meals or sleep because of gaming?
    - [ ] Often
    - [ ] Sometimes
    - [ ] Rarely
    - [ ] Never
 
 # Academic Performance:
-9. Do you think gaming has affected your academic performance?
+16. Do you think gaming has affected your academic performance?
    - [ ] Yes
    - [ ] No
-10. Have you missed important school events or exams because of gaming?
+17. Have you missed important school events or exams because of gaming?
    - [ ] Yes
    - [ ] No
 
 # Emotions and Psychology:
-11. Do you feel anxious or uneasy when you can't play games?
+18. Do you feel anxious or uneasy when you can't play games?
    - [ ] Often
    - [ ] Sometimes
    - [ ] Rarely
    - [ ] Never
-12. Do you think gaming is a way for you to escape from real-life pressures?
+19. Do you think gaming is a way for you to escape from real-life pressures?
    - [ ] Yes
    - [ ] No
 
 # Overall View:
-13. Do you think you have a tendency to get addicted to games?
+20. Do you think you have a tendency to get addicted to games?
    - [ ] Yes
    - [ ] No
-14. What kind of assistance would you like to help reduce your gaming time?
+21. What kind of assistance would you like to help reduce your gaming time?
    - [ ] School counseling
    - [ ] Parental intervention
    - [ ] Outdoor activities with friends
@@ -118,15 +118,15 @@ Gaming Habits:
    - Never: 1
 
 Views on Anti-Addiction Programs:
-14. Are you aware of anti-addiction programs?
+5. Are you aware of anti-addiction programs?
    - Yes: 10
    - No: 5
-15. Do you think anti-addiction programs are effective?
+6. Do you think anti-addiction programs are effective?
    - Very effective: 3
    - Somewhat effective: 7
    - Not effective: 4
    - Unsure: 1
-16. What features or characteristics do you hope to see in anti-addiction programs?
+7. What features or characteristics do you hope to see in anti-addiction programs?
    - Gaming time limit: 9
    - Regular reminders to take breaks: 8
    - Parental monitoring features: 7
@@ -134,59 +134,59 @@ Views on Anti-Addiction Programs:
    - Others: 2 (e.g., "Rewards for reduced playtime", "Educational content about gaming addiction")
 
 Experience with Gaming Addiction:
-9. Do you feel you have a tendency to get addicted to games?
+8. Do you feel you have a tendency to get addicted to games?
    - Yes: 7
    - No: 8
-10. Has gaming affected your daily life?
+9. Has gaming affected your daily life?
    - Yes: 6
    - No: 9
-11. Have you ever stayed up late because of gaming?
+10. Have you ever stayed up late because of gaming?
    - Yes: 8
    - No: 7
 
 Social and Interpersonal Relationships:
-5. Has gaming reduced the time you spend with family and friends?
+11. Has gaming reduced the time you spend with family and friends?
    - Often: 4
    - Sometimes: 6
    - Rarely: 4
    - Never: 1
-6. Have you had conflicts with friends due to games?
+12. Have you had conflicts with friends due to games?
    - Yes: 5
    - No: 10
 
 Physical Health:
-7. Have you experienced physical discomfort due to gaming?
+13. Have you experienced physical discomfort due to gaming?
    - Yes: 6
    - No: 9
-8. Do you neglect meals or sleep because of gaming?
+14. Do you neglect meals or sleep because of gaming?
    - Often: 3
    - Sometimes: 6
    - Rarely: 5
    - Never: 1
 
 Academic Performance:
-9. Do you think gaming has affected your academic performance?
+15. Do you think gaming has affected your academic performance?
    - Yes: 6
    - No: 9
-10. Have you missed school events or exams due to gaming?
+16. Have you missed school events or exams due to gaming?
    - Yes: 4
    - No: 11
 
 Emotions and Psychology:
-11. Do you feel anxious when you can't play games?
+17. Do you feel anxious when you can't play games?
    - Often: 3
    - Sometimes: 7
    - Rarely: 4
    - Never: 1
-12. Is gaming an escape for you?
+18. Is gaming an escape for you?
    - Yes: 8
    - No: 7
 
 Overall View:
-13. Do you think you have a tendency to get addicted to games?
+19. Do you think you have a tendency to get addicted to games?
    - Yes: 7
    - No: 8
-14. What kind of assistance would you like?
+20. What kind of assistance would you like?
    - School counseling: 5
    - Parental intervention: 6
    - Outdoor activities with friends: 7
