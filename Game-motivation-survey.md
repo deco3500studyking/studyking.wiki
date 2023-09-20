@@ -60,3 +60,8 @@ Gamers with high Immersion scores want games with interesting narratives, charac
 5. For the data of "Challenge",the score of group A is obviously lower,though both are lower than average players .(point 5)
 6. For the data of "Community",the score of group A is obviously lower.(point 6)
 7. For the data of "Strategy",the score of group A and B are obviously lower than average data,might caused by particularity of our target group.
+### paper related analyse:
+1. Online video game addiction: identification of addicted adolescent gamers
+[Antonius J. Van Rooij](https://onlinelibrary.wiley.com/authored-by/Van+Rooij/Antonius+J.), [Tim M. Schoenmakers](https://onlinelibrary.wiley.com/authored-by/Schoenmakers/Tim+M.), [Ad A. Vermulst](https://onlinelibrary.wiley.com/authored-by/Vermulst/Ad+A.), [Regina J.J.M. Van Den Eijnden](https://onlinelibrary.wiley.com/authored-by/Van+Den+Eijnden/Regina+J.J.M.), [Dike Van De Mheen](https://onlinelibrary.wiley.com/authored-by/Van+De+Mheen/Dike)
+First published: 15 September 2010 https://doi.org/10.1111/j.1360-0443.2010.03104.xCitations: [351](https://onlinelibrary.wiley.com/doi/full/10.1111/j.1360-0443.2010.03104.x?sid=vendor%3Adatabase#citedby-section)
+> According to the paper, the spending time playing games is a direct indication that teenagers have a certain level of gaming addiction.
