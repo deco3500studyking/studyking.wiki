@@ -1,10 +1,10 @@
 Gaming Addiction Survey
 
-Basic Information:
+# Basic Information:
 1. Gender: [ ] Male [ ] Female [ ] Other
 2. Age: ______ years old
 
-Gaming Habits:
+# Gaming Habits:
 3. On average, how many hours do you play games daily?
    - [ ] Less than 1 hour
    - [ ] 1-3 hours
