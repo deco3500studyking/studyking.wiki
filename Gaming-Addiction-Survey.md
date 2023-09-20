@@ -16,7 +16,7 @@ Gaming Addiction Survey
    - [ ] Rarely
    - [ ] Never
 
-Views on Anti-Addiction Programs:
+# Views on Anti-Addiction Programs:
 14. Are you aware of anti-addiction programs? [ ] Yes [ ] No
 15. Do you think anti-addiction programs are effective?
    - [ ] Very effective
@@ -42,7 +42,7 @@ Experience with Gaming Addiction:
    - [ ] Yes
    - [ ] No
 
-Social and Interpersonal Relationships:
+# Social and Interpersonal Relationships:
 5. Has gaming reduced the time you spend with family and friends?
    - [ ] Often
    - [ ] Sometimes
@@ -52,7 +52,7 @@ Social and Interpersonal Relationships:
    - [ ] Yes
    - [ ] No
 
-Physical Health:
+# Physical Health:
 7. Have you experienced physical discomfort (e.g., neck pain, vision problems) due to prolonged gaming?
    - [ ] Yes
    - [ ] No
@@ -62,7 +62,7 @@ Physical Health:
    - [ ] Rarely
    - [ ] Never
 
-Academic Performance:
+# Academic Performance:
 9. Do you think gaming has affected your academic performance?
    - [ ] Yes
    - [ ] No
@@ -70,7 +70,7 @@ Academic Performance:
    - [ ] Yes
    - [ ] No
 
-Emotions and Psychology:
+# Emotions and Psychology:
 11. Do you feel anxious or uneasy when you can't play games?
    - [ ] Often
    - [ ] Sometimes
@@ -80,7 +80,7 @@ Emotions and Psychology:
    - [ ] Yes
    - [ ] No
 
-Overall View:
+# Overall View:
 13. Do you think you have a tendency to get addicted to games?
    - [ ] Yes
    - [ ] No
@@ -93,6 +93,7 @@ Overall View:
 
 
 -------------------
+# data
 
 Basic Information:
 1. Gender:
