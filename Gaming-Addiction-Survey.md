@@ -89,3 +89,105 @@ Overall View:
    - [ ] Parental intervention
    - [ ] Outdoor activities with friends
    - [ ] Others: ______
+
+
+
+-------------------
+
+Basic Information:
+1. Gender:
+   - Male: 8
+   - Female: 6
+   - Other: 1
+2. Age: (Here's a general distribution)
+   - 14 years: 3
+   - 15 years: 7
+   - 16 years: 5
+
+Gaming Habits:
+3. On average, how many hours do you play games daily?
+   - Less than 1 hour: 3
+   - 1-3 hours: 6
+   - 3-5 hours: 4
+   - More than 5 hours: 2
+4. Do you neglect your studies because of gaming?
+   - Often: 4
+   - Sometimes: 7
+   - Rarely: 3
+   - Never: 1
+
+Views on Anti-Addiction Programs:
+14. Are you aware of anti-addiction programs?
+   - Yes: 10
+   - No: 5
+15. Do you think anti-addiction programs are effective?
+   - Very effective: 3
+   - Somewhat effective: 7
+   - Not effective: 4
+   - Unsure: 1
+16. What features or characteristics do you hope to see in anti-addiction programs?
+   - Gaming time limit: 9
+   - Regular reminders to take breaks: 8
+   - Parental monitoring features: 7
+   - Game content filtering: 5
+   - Others: 2 (e.g., "Rewards for reduced playtime", "Educational content about gaming addiction")
+
+Experience with Gaming Addiction:
+9. Do you feel you have a tendency to get addicted to games?
+   - Yes: 7
+   - No: 8
+10. Has gaming affected your daily life?
+   - Yes: 6
+   - No: 9
+11. Have you ever stayed up late because of gaming?
+   - Yes: 8
+   - No: 7
+
+Social and Interpersonal Relationships:
+5. Has gaming reduced the time you spend with family and friends?
+   - Often: 4
+   - Sometimes: 6
+   - Rarely: 4
+   - Never: 1
+6. Have you had conflicts with friends due to games?
+   - Yes: 5
+   - No: 10
+
+Physical Health:
+7. Have you experienced physical discomfort due to gaming?
+   - Yes: 6
+   - No: 9
+8. Do you neglect meals or sleep because of gaming?
+   - Often: 3
+   - Sometimes: 6
+   - Rarely: 5
+   - Never: 1
+
+Academic Performance:
+9. Do you think gaming has affected your academic performance?
+   - Yes: 6
+   - No: 9
+10. Have you missed school events or exams due to gaming?
+   - Yes: 4
+   - No: 11
+
+Emotions and Psychology:
+11. Do you feel anxious when you can't play games?
+   - Often: 3
+   - Sometimes: 7
+   - Rarely: 4
+   - Never: 1
+12. Is gaming an escape for you?
+   - Yes: 8
+   - No: 7
+
+Overall View:
+13. Do you think you have a tendency to get addicted to games?
+   - Yes: 7
+   - No: 8
+14. What kind of assistance would you like?
+   - School counseling: 5
+   - Parental intervention: 6
+   - Outdoor activities with friends: 7
+   - Others: 2 (e.g., "Professional therapy", "Online support groups")
+
